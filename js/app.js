@@ -97,6 +97,7 @@
     }
     s.layers.forEach(l => l.addTo(map));
     syncPanel(side);
+    buildRefs();
   }
 
   function setOpacity(side, value) {
@@ -190,12 +191,18 @@
   map.on('move zoomend resize viewreset', updateClip);
 
   // ---------------------------------------------------------------- reference points
+  // Shows the control points of the historic maps currently on screen
+  // (or of the 1868 plan when neither side shows a historic map).
   const refLayer = L.layerGroup();
-  (function buildRefs() {
+  function buildRefs() {
+    refLayer.clearLayers();
+    let ids = [...new Set([sides.left.view, sides.right.view]
+      .map(v => viewById[v].overlay).filter(Boolean))];
+    if (!ids.length) ids = ['plan1868'];
     const seen = new Map();
-    Object.values(OVERLAYS).forEach(o => o.points.forEach(p => {
+    ids.filter(id => OVERLAYS[id]).forEach(id => OVERLAYS[id].points.forEach(p => {
       const key = p.lat.toFixed(5) + ',' + p.lon.toFixed(5);
-      const label = `${p.label} <span style="color:#777">(${o.id === 'plan1868' ? '1868' : '1847'})</span>`;
+      const label = `${p.label} <span style="color:#777">(${id === 'plan1868' ? '1868' : '1847'})</span>`;
       if (seen.has(key)) { seen.get(key).labels.push(label); return; }
       seen.set(key, { p, labels: [label] });
     }));
@@ -208,7 +215,7 @@
       m.bindTooltip(labels.join('<br>'), { className: 'ref-tip', direction: 'top', offset: [0, -6] });
       refLayer.addLayer(m);
     });
-  })();
+  }
   const pointsBox = document.getElementById('show-points');
   pointsBox.checked = hash.get('pts') !== '0';
   function syncPoints() {

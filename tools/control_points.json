@@ -86,13 +86,13 @@
  {
   "map": "estate1847",
   "id": "cemetery",
-  "label": "Cemetery (red)",
+  "label": "Cemetery (red), at the centre of the 1868 plot 179",
   "px": [
    1033,
    507
   ],
-  "lat": 51.3134671,
-  "lon": 22.9787782,
+  "lat": 51.3131896,
+  "lon": 22.9788112,
   "key": true
  },
  {

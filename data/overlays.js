@@ -104,17 +104,17 @@ window.OVERLAYS = {
   "image": "maps/estate1847.webp",
   "bounds": [
    [
-    51.2262396,
-    22.8991581
+    51.2262035,
+    22.8991064
    ],
    [
-    51.3381375,
-    23.1073893
+    51.3378386,
+    23.1074993
    ]
   ],
   "size": [
    4096,
-   3519
+   3508
   ],
   "points": [
    {
@@ -126,9 +126,9 @@ window.OVERLAYS = {
    },
    {
     "id": "cemetery",
-    "label": "Cemetery (red)",
-    "lat": 51.3134671,
-    "lon": 22.9787782,
+    "label": "Cemetery (red), at the centre of the 1868 plot 179",
+    "lat": 51.3131896,
+    "lon": 22.9788112,
     "key": true
    },
    {
