@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puchaczów: 1847 · 1868 · today</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of Puchaczów"></div>
+
+  <!-- swipe divider -->
+  <div id="divider" role="slider" tabindex="0" aria-label="Swipe position"
+       aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <div class="divider-line"></div>
+    <div class="divider-handle" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+
+  <!-- side panels -->
+  <section class="panel panel-left" data-side="left">
+    <label class="panel-label" for="view-left">Left</label>
+    <select id="view-left" class="view-select"></select>
+    <label class="opacity">
+      <span>Opacity</span>
+      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Left map opacity">
+      <output>100%</output>
+    </label>
+  </section>
+
+  <section class="panel panel-right" data-side="right">
+    <label class="panel-label" for="view-right">Right</label>
+    <select id="view-right" class="view-select"></select>
+    <label class="opacity">
+      <span>Opacity</span>
+      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Right map opacity">
+      <output>100%</output>
+    </label>
+  </section>
+
+  <!-- bottom toolbar -->
+  <nav class="toolbar">
+    <button type="button" data-zoom="plan1868">Town</button>
+    <button type="button" data-zoom="estate1847">Whole estate</button>
+    <label class="check"><input type="checkbox" id="show-points" checked> Reference points</label>
+    <button type="button" id="about-btn" aria-expanded="false" aria-controls="about">About</button>
+  </nav>
+
+  <aside id="about" hidden>
+    <button type="button" class="close" aria-label="Close">×</button>
+    <h1>Puchaczów: 1847 · 1868 · today</h1>
+    <p>Drag the handle in the middle to swipe between two views. Each side can show today's
+      satellite image, a street map, or one of the two historic maps laid over the satellite image.
+      Use <em>Opacity</em> to see through a historic map.</p>
+    <h2>The maps</h2>
+    <ul>
+      <li><b>1868 cadastral plan</b> of the town of Puchaczów (sheet VII).</li>
+      <li><b>1847 general map</b> of the Puchaczów estate (<i>Mappa Ogólna Dóbr … Puchaczów</i>).</li>
+    </ul>
+    <p>Scans: Archiwum Państwowe w Lublinie.</p>
+    <h2>How they were aligned</h2>
+    <p>Each scan was warped onto the map with a thin-plate spline through hand-picked control
+      points: the annotated cemetery (red), road junction (yellow) and church (magenta), plus
+      streets, bridges, villages and road bends recognisable in both the old map and the
+      satellite image. The three annotated points match exactly. Elsewhere the 1868 plan is
+      typically within about 10–15&nbsp;m. The 1847 map is more schematic: the town is drawn
+      slightly too large and too close to Stara Wieś, so expect errors of a few tens of metres
+      away from the town.</p>
+    <p>Turn on <em>Reference points</em> to see the control points; hover one to see its name.</p>
+    <p class="credits"><a href="../">More projects</a> · Imagery © Esri, Maxar, Earthstar Geographics · Street map © Esri, HERE, Garmin, OpenStreetMap contributors</p>
+  </aside>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/overlays.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

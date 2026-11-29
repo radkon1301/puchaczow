@@ -1,0 +1,254 @@
+[
+ {
+  "map": "plan1868",
+  "id": "intersection",
+  "label": "Road junction north of town (yellow)",
+  "px": [
+   1748,
+   1012
+  ],
+  "lat": 51.3126088,
+  "lon": 22.975148,
+  "key": true
+ },
+ {
+  "map": "plan1868",
+  "id": "cemetery",
+  "label": "Cemetery, NW corner of plot 179 (red)",
+  "px": [
+   2292,
+   873
+  ],
+  "lat": 51.3134806,
+  "lon": 22.9785597,
+  "key": true
+ },
+ {
+  "map": "plan1868",
+  "id": "church",
+  "label": "Church (magenta)",
+  "px": [
+   2060,
+   2150
+  ],
+  "lat": 51.308216,
+  "lon": 22.9782379,
+  "key": true
+ },
+ {
+  "map": "plan1868",
+  "id": "rynek_n",
+  "label": "Main road / street north of the Rynek",
+  "px": [
+   1655,
+   1910
+  ],
+  "lat": 51.3090007,
+  "lon": 22.9753089,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "rynek_s",
+  "label": "Main road / street south of the Rynek",
+  "px": [
+   1655,
+   2355
+  ],
+  "lat": 51.3070557,
+  "lon": 22.9756629,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "bridge_s",
+  "label": "Bridge on the road south of town",
+  "px": [
+   1555,
+   2715
+  ],
+  "lat": 51.3054996,
+  "lon": 22.9749334,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "intersection",
+  "label": "Road junction north of town (yellow)",
+  "px": [
+   960,
+   558
+  ],
+  "lat": 51.3126088,
+  "lon": 22.975148,
+  "key": true
+ },
+ {
+  "map": "estate1847",
+  "id": "cemetery",
+  "label": "Cemetery (red)",
+  "px": [
+   1033,
+   507
+  ],
+  "lat": 51.3134671,
+  "lon": 22.9787782,
+  "key": true
+ },
+ {
+  "map": "estate1847",
+  "id": "church",
+  "label": "Church (magenta)",
+  "px": [
+   1065,
+   665
+  ],
+  "lat": 51.308216,
+  "lon": 22.9782379,
+  "key": true
+ },
+ {
+  "map": "estate1847",
+  "id": "causeway",
+  "label": "Causeway / road crossing the stream south of town",
+  "px": [
+   1030,
+   730
+  ],
+  "lat": 51.3063349,
+  "lon": 22.9743209,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "stara_wies",
+  "label": "Stara Wieś: road from town meets the village street",
+  "px": [
+   1040,
+   778
+  ],
+  "lat": 51.3047189,
+  "lon": 22.9734563,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "lake_w",
+  "label": "Small lake west of town (centre)",
+  "px": [
+   529,
+   533
+  ],
+  "lat": 51.3166481,
+  "lon": 22.9532897,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "turowola",
+  "label": "Turowola: crossroads at west end of village",
+  "px": [
+   628,
+   742
+  ],
+  "lat": 51.3092174,
+  "lon": 22.9563931,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "brzeziny",
+  "label": "Brzeziny: side road leaving main road to SSE",
+  "px": [
+   1307,
+   852
+  ],
+  "lat": 51.2990662,
+  "lon": 22.9898716,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "wesolowka",
+  "label": "Wesołówka: bend of the main road",
+  "px": [
+   1955,
+   962
+  ],
+  "lat": 51.2901256,
+  "lon": 23.0194736,
+  "key": false
+ },
+ {
+  "map": "estate1847",
+  "id": "szpica",
+  "label": "Szpica: road north from the village",
+  "px": [
+   1912,
+   1678
+  ],
+  "lat": 51.266805,
+  "lon": 23.0059781,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "street_bend",
+  "label": "Street east of the junction: bend where it turns east",
+  "px": [
+   2435,
+   1614
+  ],
+  "lat": 51.3105768,
+  "lon": 22.9804587,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "street_east",
+  "label": "Street, east end of the village (centre between house rows)",
+  "px": [
+   3090,
+   1689
+  ],
+  "lat": 51.3106505,
+  "lon": 22.984643,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "ne_road_1",
+  "label": "Road to the north-east (centreline)",
+  "px": [
+   2050,
+   929
+  ],
+  "lat": 51.3131149,
+  "lon": 22.9771063,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "ne_road_2",
+  "label": "Road to the north-east (centreline)",
+  "px": [
+   2400,
+   815
+  ],
+  "lat": 51.313829,
+  "lon": 22.9793181,
+  "key": false
+ },
+ {
+  "map": "plan1868",
+  "id": "ne_road_3",
+  "label": "Road to the north-east (centreline)",
+  "px": [
+   2900,
+   652
+  ],
+  "lat": 51.3148747,
+  "lon": 22.9824579,
+  "key": false
+ }
+]
