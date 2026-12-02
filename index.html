@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Puchaczów: 1847 · 1868 · today</title>
+  <title>Puchaczów: 1847 · 1868 · dziś</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div id="map" aria-label="Map of Puchaczów"></div>
+  <div id="map" aria-label="Mapa Puchaczowa"></div>
 
   <!-- swipe divider -->
-  <div id="divider" role="slider" tabindex="0" aria-label="Swipe position"
+  <div id="divider" role="slider" tabindex="0" aria-label="Położenie suwaka"
        aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
     <div class="divider-line"></div>
     <div class="divider-handle" aria-hidden="true">
@@ -21,55 +21,55 @@
 
   <!-- side panels -->
   <section class="panel panel-left" data-side="left">
-    <label class="panel-label" for="view-left">Left</label>
+    <label class="panel-label" for="view-left">Lewa strona</label>
     <select id="view-left" class="view-select"></select>
     <label class="opacity">
-      <span>Opacity</span>
-      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Left map opacity">
+      <span>Krycie</span>
+      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Krycie lewej mapy">
       <output>100%</output>
     </label>
   </section>
 
   <section class="panel panel-right" data-side="right">
-    <label class="panel-label" for="view-right">Right</label>
+    <label class="panel-label" for="view-right">Prawa strona</label>
     <select id="view-right" class="view-select"></select>
     <label class="opacity">
-      <span>Opacity</span>
-      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Right map opacity">
+      <span>Krycie</span>
+      <input type="range" min="0" max="1000" value="1000" class="opacity-range" aria-label="Krycie prawej mapy">
       <output>100%</output>
     </label>
   </section>
 
   <!-- bottom toolbar -->
   <nav class="toolbar">
-    <button type="button" data-zoom="plan1868">Town</button>
-    <button type="button" data-zoom="estate1847">Whole estate</button>
-    <label class="check"><input type="checkbox" id="show-points" checked> Reference points</label>
-    <button type="button" id="about-btn" aria-expanded="false" aria-controls="about">About</button>
+    <button type="button" data-zoom="plan1868">Miasto</button>
+    <button type="button" data-zoom="estate1847">Całe dobra</button>
+    <label class="check"><input type="checkbox" id="show-points" checked> Punkty odniesienia</label>
+    <button type="button" id="about-btn" aria-expanded="false" aria-controls="about">O mapie</button>
   </nav>
 
   <aside id="about" hidden>
-    <button type="button" class="close" aria-label="Close">×</button>
-    <h1>Puchaczów: 1847 · 1868 · today</h1>
-    <p>Drag the handle in the middle to swipe between two views. Each side can show today's
-      satellite image, a street map, or one of the two historic maps laid over the satellite image.
-      Use <em>Opacity</em> to see through a historic map.</p>
-    <h2>The maps</h2>
+    <button type="button" class="close" aria-label="Zamknij">×</button>
+    <h1>Puchaczów: 1847 · 1868 · dziś</h1>
+    <p>Przeciągnij uchwyt pośrodku, aby przesuwać granicę między dwoma widokami. Każda strona może
+      pokazywać dzisiejsze zdjęcie satelitarne, mapę ulic albo jedną z dwóch historycznych map
+      nałożonych na zdjęcie satelitarne. Suwak <em>Krycie</em> pozwala prześwietlić mapę historyczną.</p>
+    <h2>Mapy</h2>
     <ul>
-      <li><b>1868 cadastral plan</b> of the town of Puchaczów (sheet VII).</li>
-      <li><b>1847 general map</b> of the Puchaczów estate (<i>Mappa Ogólna Dóbr … Puchaczów</i>).</li>
+      <li><b>Plan katastralny</b> miasta Puchaczowa z 1868 r. (arkusz VII).</li>
+      <li><b>Mapa ogólna</b> dóbr Puchaczów z 1847 r. (<i>Mappa Ogólna Dóbr … Puchaczów</i>).</li>
     </ul>
-    <p>Scans: Archiwum Państwowe w Lublinie.</p>
-    <h2>How they were aligned</h2>
-    <p>Each scan was warped onto the map with a thin-plate spline through hand-picked control
-      points: the annotated cemetery (red), road junction (yellow) and church (magenta), plus
-      streets, bridges, villages and road bends recognisable in both the old map and the
-      satellite image. The three annotated points match exactly. Elsewhere the 1868 plan is
-      typically within about 10–15&nbsp;m. The 1847 map is more schematic: the town is drawn
-      slightly too large and too close to Stara Wieś, so expect errors of a few tens of metres
-      away from the town.</p>
-    <p>Turn on <em>Reference points</em> to see the control points; hover one to see its name.</p>
-    <p class="credits"><a href="../">More projects</a> · Imagery © Esri, Maxar, Earthstar Geographics · Street map © Esri, HERE, Garmin, OpenStreetMap contributors</p>
+    <p>Skany: Archiwum Państwowe w Lublinie.</p>
+    <h2>Jak zostały dopasowane</h2>
+    <p>Każdy skan został dopasowany do mapy metodą thin-plate spline (funkcji sklejanych cienkiej
+      płyty) na podstawie ręcznie wybranych punktów kontrolnych: zaznaczonych cmentarza (czerwony),
+      skrzyżowania dróg (żółty) i kościoła (purpurowy), a także ulic, mostów, wsi i zakrętów dróg
+      rozpoznawalnych zarówno na starej mapie, jak i na zdjęciu satelitarnym. Trzy zaznaczone punkty
+      pokrywają się dokładnie. W pozostałych miejscach plan z 1868 r. odbiega zwykle o ok.
+      10–15&nbsp;m. Mapa z 1847 r. jest bardziej schematyczna: miasto narysowano nieco za duże
+      i za blisko Starej Wsi, więc z dala od miasta błędy mogą sięgać kilkudziesięciu metrów.</p>
+    <p>Włącz <em>Punkty odniesienia</em>, aby zobaczyć punkty kontrolne; najedź na punkt, by zobaczyć jego nazwę.</p>
+    <p class="credits"><a href="../">Więcej projektów</a> · Zdjęcia © Esri, Maxar, Earthstar Geographics · Mapa ulic © Esri, HERE, Garmin, współtwórcy OpenStreetMap</p>
   </aside>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>

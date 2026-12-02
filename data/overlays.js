@@ -2,7 +2,7 @@
 window.OVERLAYS = {
  "plan1868": {
   "id": "plan1868",
-  "title": "1868 cadastral plan of Puchaczów",
+  "title": "Plan katastralny Puchaczowa z 1868 r.",
   "image": "maps/plan1868.webp",
   "bounds": [
    [
@@ -21,77 +21,77 @@ window.OVERLAYS = {
   "points": [
    {
     "id": "intersection",
-    "label": "Road junction north of town (yellow)",
+    "label": "Skrzyżowanie dróg na północ od miasta (żółty)",
     "lat": 51.3126088,
     "lon": 22.975148,
     "key": true
    },
    {
     "id": "cemetery",
-    "label": "Cemetery, NW corner of plot 179 (red)",
+    "label": "Cmentarz, płn.-zach. narożnik działki 179 (czerwony)",
     "lat": 51.3134806,
     "lon": 22.9785597,
     "key": true
    },
    {
     "id": "church",
-    "label": "Church (magenta)",
+    "label": "Kościół (purpurowy)",
     "lat": 51.308216,
     "lon": 22.9782379,
     "key": true
    },
    {
     "id": "rynek_n",
-    "label": "Main road / street north of the Rynek",
+    "label": "Główna droga / ulica na północ od Rynku",
     "lat": 51.3090007,
     "lon": 22.9753089,
     "key": false
    },
    {
     "id": "rynek_s",
-    "label": "Main road / street south of the Rynek",
+    "label": "Główna droga / ulica na południe od Rynku",
     "lat": 51.3070557,
     "lon": 22.9756629,
     "key": false
    },
    {
     "id": "bridge_s",
-    "label": "Bridge on the road south of town",
+    "label": "Most na drodze na południe od miasta",
     "lat": 51.3054996,
     "lon": 22.9749334,
     "key": false
    },
    {
     "id": "street_bend",
-    "label": "Street east of the junction: bend where it turns east",
+    "label": "Ulica na wschód od skrzyżowania: zakręt, gdzie skręca na wschód",
     "lat": 51.3105768,
     "lon": 22.9804587,
     "key": false
    },
    {
     "id": "street_east",
-    "label": "Street, east end of the village (centre between house rows)",
+    "label": "Ulica, wschodni koniec wsi (środek między rzędami domów)",
     "lat": 51.3106505,
     "lon": 22.984643,
     "key": false
    },
    {
     "id": "ne_road_1",
-    "label": "Road to the north-east (centreline)",
+    "label": "Droga na północny wschód (oś drogi)",
     "lat": 51.3131149,
     "lon": 22.9771063,
     "key": false
    },
    {
     "id": "ne_road_2",
-    "label": "Road to the north-east (centreline)",
+    "label": "Droga na północny wschód (oś drogi)",
     "lat": 51.313829,
     "lon": 22.9793181,
     "key": false
    },
    {
     "id": "ne_road_3",
-    "label": "Road to the north-east (centreline)",
+    "label": "Droga na północny wschód (oś drogi)",
     "lat": 51.3148747,
     "lon": 22.9824579,
     "key": false
@@ -100,7 +100,7 @@ window.OVERLAYS = {
  },
  "estate1847": {
   "id": "estate1847",
-  "title": "1847 general map of the Puchaczów estate",
+  "title": "Mapa ogólna dóbr Puchaczów z 1847 r.",
   "image": "maps/estate1847.webp",
   "bounds": [
    [
@@ -119,70 +119,70 @@ window.OVERLAYS = {
   "points": [
    {
     "id": "intersection",
-    "label": "Road junction north of town (yellow)",
+    "label": "Skrzyżowanie dróg na północ od miasta (żółty)",
     "lat": 51.3126088,
     "lon": 22.975148,
     "key": true
    },
    {
     "id": "cemetery",
-    "label": "Cemetery (red), at the centre of the 1868 plot 179",
+    "label": "Cmentarz (czerwony), w środku działki 179 z 1868 r.",
     "lat": 51.3131896,
     "lon": 22.9788112,
     "key": true
    },
    {
     "id": "church",
-    "label": "Church (magenta)",
+    "label": "Kościół (purpurowy)",
     "lat": 51.308216,
     "lon": 22.9782379,
     "key": true
    },
    {
     "id": "causeway",
-    "label": "Causeway / road crossing the stream south of town",
+    "label": "Grobla / droga przez strumień na południe od miasta",
     "lat": 51.3063349,
     "lon": 22.9743209,
     "key": false
    },
    {
     "id": "stara_wies",
-    "label": "Stara Wieś: road from town meets the village street",
+    "label": "Stara Wieś: droga z miasta dochodzi do ulicy wsi",
     "lat": 51.3047189,
     "lon": 22.9734563,
     "key": false
    },
    {
     "id": "lake_w",
-    "label": "Small lake west of town (centre)",
+    "label": "Mały staw na zachód od miasta (środek)",
     "lat": 51.3166481,
     "lon": 22.9532897,
     "key": false
    },
    {
     "id": "turowola",
-    "label": "Turowola: crossroads at west end of village",
+    "label": "Turowola: skrzyżowanie na zachodnim końcu wsi",
     "lat": 51.3092174,
     "lon": 22.9563931,
     "key": false
    },
    {
     "id": "brzeziny",
-    "label": "Brzeziny: side road leaving main road to SSE",
+    "label": "Brzeziny: boczna droga odchodząca od głównej na płd.-płd.-wsch.",
     "lat": 51.2990662,
     "lon": 22.9898716,
     "key": false
    },
    {
     "id": "wesolowka",
-    "label": "Wesołówka: bend of the main road",
+    "label": "Wesołówka: zakręt głównej drogi",
     "lat": 51.2901256,
     "lon": 23.0194736,
     "key": false
    },
    {
     "id": "szpica",
-    "label": "Szpica: road north from the village",
+    "label": "Szpica: droga na północ od wsi",
     "lat": 51.266805,
     "lon": 23.0059781,
     "key": false

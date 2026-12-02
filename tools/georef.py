@@ -22,14 +22,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 MAPS = {
     "plan1868": {
-        "title": "1868 cadastral plan of Puchaczów",
+        "title": "Plan katastralny Puchaczowa z 1868 r.",
         "src": "puch2.jpg",
         "cut_bottom": 3405,      # black archive banner below this row
         "max_px": 4096,          # keep textures <= 4096 px for weak GPUs
         "smooth": 0.0,           # TPS regularisation for non-key points
     },
     "estate1847": {
-        "title": "1847 general map of the Puchaczów estate",
+        "title": "Mapa ogólna dóbr Puchaczów z 1847 r.",
         "src": "map.jpg",
         "cut_bottom": 2510,
         "max_px": 4096,

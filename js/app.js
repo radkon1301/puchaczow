@@ -14,14 +14,14 @@
       url: ESRI + 'World_Imagery/MapServer/tile/{z}/{y}/{x}',
       options: {
         maxNativeZoom: 18, maxZoom: MAX_ZOOM,
-        attribution: 'Imagery © <a href="https://www.esri.com/">Esri</a>, Maxar, Earthstar Geographics',
+        attribution: 'Zdjęcia © <a href="https://www.esri.com/">Esri</a>, Maxar, Earthstar Geographics',
       },
     },
     streets: {
       url: ESRI + 'World_Street_Map/MapServer/tile/{z}/{y}/{x}',
       options: {
         maxNativeZoom: 19, maxZoom: MAX_ZOOM,
-        attribution: 'Street map © <a href="https://www.esri.com/">Esri</a>, HERE, Garmin, © OpenStreetMap contributors',
+        attribution: 'Mapa ulic © <a href="https://www.esri.com/">Esri</a>, HERE, Garmin, © współtwórcy OpenStreetMap',
       },
     },
   };
@@ -35,10 +35,10 @@
 
   // id -> what a side shows. Historic maps are laid over the satellite image.
   const VIEWS = [
-    { id: 'plan1868', label: '1868 cadastral plan', base: 'sat', overlay: 'plan1868' },
-    { id: 'estate1847', label: '1847 estate map', base: 'sat', overlay: 'estate1847' },
-    { id: 'sat', label: 'Satellite (today)', base: 'sat' },
-    { id: 'streets', label: 'Street map (today)', base: 'streets' },
+    { id: 'plan1868', label: 'Plan katastralny 1868', base: 'sat', overlay: 'plan1868' },
+    { id: 'estate1847', label: 'Mapa dóbr 1847', base: 'sat', overlay: 'estate1847' },
+    { id: 'sat', label: 'Satelita (dziś)', base: 'sat' },
+    { id: 'streets', label: 'Mapa ulic (dziś)', base: 'streets' },
   ];
   const viewById = Object.fromEntries(VIEWS.map(v => [v.id, v]));
 
@@ -55,7 +55,7 @@
   L.control.zoom({ position: 'bottomright' }).addTo(map);
   L.control.scale({ position: 'bottomleft', imperial: false }).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
-  map.attributionControl.addAttribution('Historic scans: Archiwum Państwowe w Lublinie');
+  map.attributionControl.addAttribution('Skany historyczne: Archiwum Państwowe w Lublinie');
 
   const panes = {};
   ['left', 'right'].forEach((side, i) => {

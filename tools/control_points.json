@@ -2,7 +2,7 @@
  {
   "map": "plan1868",
   "id": "intersection",
-  "label": "Road junction north of town (yellow)",
+  "label": "Skrzyżowanie dróg na północ od miasta (żółty)",
   "px": [
    1748,
    1012
@@ -14,7 +14,7 @@
  {
   "map": "plan1868",
   "id": "cemetery",
-  "label": "Cemetery, NW corner of plot 179 (red)",
+  "label": "Cmentarz, płn.-zach. narożnik działki 179 (czerwony)",
   "px": [
    2292,
    873
@@ -26,7 +26,7 @@
  {
   "map": "plan1868",
   "id": "church",
-  "label": "Church (magenta)",
+  "label": "Kościół (purpurowy)",
   "px": [
    2060,
    2150
@@ -38,7 +38,7 @@
  {
   "map": "plan1868",
   "id": "rynek_n",
-  "label": "Main road / street north of the Rynek",
+  "label": "Główna droga / ulica na północ od Rynku",
   "px": [
    1655,
    1910
@@ -50,7 +50,7 @@
  {
   "map": "plan1868",
   "id": "rynek_s",
-  "label": "Main road / street south of the Rynek",
+  "label": "Główna droga / ulica na południe od Rynku",
   "px": [
    1655,
    2355
@@ -62,7 +62,7 @@
  {
   "map": "plan1868",
   "id": "bridge_s",
-  "label": "Bridge on the road south of town",
+  "label": "Most na drodze na południe od miasta",
   "px": [
    1555,
    2715
@@ -74,7 +74,7 @@
  {
   "map": "estate1847",
   "id": "intersection",
-  "label": "Road junction north of town (yellow)",
+  "label": "Skrzyżowanie dróg na północ od miasta (żółty)",
   "px": [
    960,
    558
@@ -86,7 +86,7 @@
  {
   "map": "estate1847",
   "id": "cemetery",
-  "label": "Cemetery (red), at the centre of the 1868 plot 179",
+  "label": "Cmentarz (czerwony), w środku działki 179 z 1868 r.",
   "px": [
    1033,
    507
@@ -98,7 +98,7 @@
  {
   "map": "estate1847",
   "id": "church",
-  "label": "Church (magenta)",
+  "label": "Kościół (purpurowy)",
   "px": [
    1065,
    665
@@ -110,7 +110,7 @@
  {
   "map": "estate1847",
   "id": "causeway",
-  "label": "Causeway / road crossing the stream south of town",
+  "label": "Grobla / droga przez strumień na południe od miasta",
   "px": [
    1030,
    730
@@ -122,7 +122,7 @@
  {
   "map": "estate1847",
   "id": "stara_wies",
-  "label": "Stara Wieś: road from town meets the village street",
+  "label": "Stara Wieś: droga z miasta dochodzi do ulicy wsi",
   "px": [
    1040,
    778
@@ -134,7 +134,7 @@
  {
   "map": "estate1847",
   "id": "lake_w",
-  "label": "Small lake west of town (centre)",
+  "label": "Mały staw na zachód od miasta (środek)",
   "px": [
    529,
    533
@@ -146,7 +146,7 @@
  {
   "map": "estate1847",
   "id": "turowola",
-  "label": "Turowola: crossroads at west end of village",
+  "label": "Turowola: skrzyżowanie na zachodnim końcu wsi",
   "px": [
    628,
    742
@@ -158,7 +158,7 @@
  {
   "map": "estate1847",
   "id": "brzeziny",
-  "label": "Brzeziny: side road leaving main road to SSE",
+  "label": "Brzeziny: boczna droga odchodząca od głównej na płd.-płd.-wsch.",
   "px": [
    1307,
    852
@@ -170,7 +170,7 @@
  {
   "map": "estate1847",
   "id": "wesolowka",
-  "label": "Wesołówka: bend of the main road",
+  "label": "Wesołówka: zakręt głównej drogi",
   "px": [
    1955,
    962
@@ -182,7 +182,7 @@
  {
   "map": "estate1847",
   "id": "szpica",
-  "label": "Szpica: road north from the village",
+  "label": "Szpica: droga na północ od wsi",
   "px": [
    1912,
    1678
@@ -194,7 +194,7 @@
  {
   "map": "plan1868",
   "id": "street_bend",
-  "label": "Street east of the junction: bend where it turns east",
+  "label": "Ulica na wschód od skrzyżowania: zakręt, gdzie skręca na wschód",
   "px": [
    2435,
    1614
@@ -206,7 +206,7 @@
  {
   "map": "plan1868",
   "id": "street_east",
-  "label": "Street, east end of the village (centre between house rows)",
+  "label": "Ulica, wschodni koniec wsi (środek między rzędami domów)",
   "px": [
    3090,
    1689
@@ -218,7 +218,7 @@
  {
   "map": "plan1868",
   "id": "ne_road_1",
-  "label": "Road to the north-east (centreline)",
+  "label": "Droga na północny wschód (oś drogi)",
   "px": [
    2050,
    929
@@ -230,7 +230,7 @@
  {
   "map": "plan1868",
   "id": "ne_road_2",
-  "label": "Road to the north-east (centreline)",
+  "label": "Droga na północny wschód (oś drogi)",
   "px": [
    2400,
    815
@@ -242,7 +242,7 @@
  {
   "map": "plan1868",
   "id": "ne_road_3",
-  "label": "Road to the north-east (centreline)",
+  "label": "Droga na północny wschód (oś drogi)",
   "px": [
    2900,
    652
